@@ -7,3 +7,4 @@ roles:
 # NOTE: list all collections used here (even if included in `ansible`)
 collections:
   - name: community.crypto
+    version: "<3.0.0" # 3.x dropped python 3.6 (rockylinux8)
