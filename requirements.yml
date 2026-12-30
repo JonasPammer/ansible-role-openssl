@@ -1,10 +1,17 @@
 ---
 roles:
   - name: jonaspammer.pip
+    src: https://github.com/JonasPammer/ansible-role-pip.git
+    scm: git
+    version: "1.0.4+1"
   - name: jonaspammer.bootstrap
+    src: https://github.com/JonasPammer/ansible-role-bootstrap.git
+    scm: git
+    version: "3.0.3+2"
 #  - name: jonaspammer.core_dependencies
 
 # NOTE: list all collections used here (even if included in `ansible`)
 collections:
-  - name: community.crypto
-    version: "<3.0.0" # 3.x dropped python 3.6 (rockylinux8)
+  - name: https://github.com/ansible-collections/community.crypto.git
+    type: git
+    version: "2.26.9" # 3.x dropped python 3.6 (rockylinux8)
